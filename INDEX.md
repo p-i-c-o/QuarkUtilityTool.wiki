@@ -1,3 +1,3 @@
 ### INDEX
 
-## PAGE 1: History of the Project
+PAGE 1: History of the Project
