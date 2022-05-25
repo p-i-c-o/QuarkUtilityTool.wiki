@@ -1,6 +1,6 @@
 # Installation
 
-### The steps below are how to install the N3 Quark Utility Tool:
+The steps below are how to install the N3 Quark Utility Tool:
 
 
 _These instructions are for MacOS only (may work on linux, not tested yet)_
