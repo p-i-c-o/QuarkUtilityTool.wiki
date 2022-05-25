@@ -1,1 +1,3 @@
+# The history of the Project
+
 The N3 QUARK is a cheap and affordable alternative to the Rubber Ducky by Hak5. I started this project when I made my own Rubber Ducky replica a few years ago and I was impressed by its capabilities. I thought of a few use cases, and I found so many. I decided to, with the help of a few of my friends, create a simple app for macOS that helps people use this N3 Quark with ease, due to the complicated compatibility with macOS.
