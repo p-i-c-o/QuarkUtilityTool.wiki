@@ -2,4 +2,4 @@ Welcome to the QuarkUtilityTool wiki!
 
 # INDEX
 
-###  [PAGE 1: History of the Project](https://github.com/p-i-c-o/QuarkUtilityTool/wiki/Page-1:-History-of-the-Project)
+###  [PAGE 1:](https://github.com/p-i-c-o/QuarkUtilityTool/wiki/Page-1:-History-of-the-Project) History of the Project
